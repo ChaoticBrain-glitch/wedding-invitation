@@ -1,7 +1,7 @@
 "use client";
 
-import { useState, useRef, useEffect } from "react";
-import { Music, Volume2, VolumeX } from "lucide-react";
+import { useState, useRef } from "react";
+import { Volume2, VolumeX } from "lucide-react";
 import { weddingConfig } from "@/data/config";
 
 export default function MusicPlayer() {

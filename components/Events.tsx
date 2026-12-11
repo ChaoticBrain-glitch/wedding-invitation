@@ -21,7 +21,7 @@ import {
 } from "@/lib/utils";
 
 // Icon mapping
-const iconMap: Record<string, any> = {
+const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   sparkles: Sparkles,
   palette: Palette,
   heart: Heart,
